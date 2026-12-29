@@ -299,11 +299,11 @@ public class MainActivity extends Activity {
             p.setColor(Color.rgb(64,164,209));
             c.drawOval(1200,900,1530,1160,p);
 
-            p.setColor(Color.rgb(139,208,220));
-            c.setStyle(Paint.Style.STROKE);
-            p.setStrokeWidth(5);
-            c.drawOval(1210,910,1520,1150,p);
-            c.setStyle(Paint.Style.FILL);
+           p.setColor(Color.rgb(139,208,220));
+p.setStyle(Paint.Style.STROKE);
+p.setStrokeWidth(5);
+c.drawOval(1210,910,1520,1150,p);
+p.setStyle(Paint.Style.FILL);
 
             emoji(c,"🐟",1300,1040,45);
             emoji(c,"🌿",1190,940,35);
